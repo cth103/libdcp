@@ -6,7 +6,7 @@ Library for reading and writing Digital Cinema Packages (DCPs).
 # Acknowledgements
 
 Wolfgang Woehl's cinemaslides was most informative on the
-nasty details of encryption.
+details of encryption.
 
 libdcp is written by Carl Hetherington and Mart Jansink.
 Bugfixes were received from Philip Tschiemer.
@@ -54,8 +54,8 @@ Bugfixes were received from Philip Tschiemer.
 
 # A note on building for macOS
 
-As goto solution, all dependencies can be installed using [Homebrew](https://brew.sh/).
-Make sure to add the respective `PKG_CONFIG_PATH` paths so the packages are indeed found.
+All dependencies can be installed using [Homebrew](https://brew.sh/).
+Make sure to add the respective `PKG_CONFIG_PATH` paths so the packages are found.
 
 ```bash
 ## Default Homebrew paths
@@ -72,8 +72,8 @@ PKG_CONFIG_PATH="$PKG_CONFIG_PATH:/usr/local/opt/libxml2/lib/pkgconfig"
 export PKG_CONFIG_PATH
 ```
 
-If you want support for *OpenMP*, the standard llvm compiler coming with Xcode (or rather its command line tools) does not support it such that you will have to override the compiler (using the `CXX` environment variable).
-The version provided through Homebrew will work (or any of your choice) along with `--openmp=omp`.
+XCode's LLVM compiler does not support *OpenMP*, so if you want to use it you will need to override the compiler (with the `CXX` environment variable).
+The version provided through Homebrew will work, with `--openmp=omp`.
 
 ```bash
 ## Default Homebrew path
