@@ -8,7 +8,7 @@ Library for reading and writing Digital Cinema Packages (DCPs).
 Wolfgang Woehl's cinemaslides was most informative on the
 details of encryption.
 
-libdcp is written by Carl Hetherington and Mart Jansink.
+libdcp is written by Carl Hetherington, Mart Jansink and Jaume Puig.
 Bugfixes were received from Philip Tschiemer.
 
 
